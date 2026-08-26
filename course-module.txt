@@ -1,1 +1,2 @@
 Course module 
+Add course details 
